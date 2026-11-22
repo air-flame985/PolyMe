@@ -2,8 +2,6 @@
 
 PolyMe 个人网站的开屏页。画面以星球、星芒和几何结构分层组成，星芒展开时，暗星和地平线逐步显现。PolyMe 字样与四个 SVG 入口叠加在原画幅上。
 
-![PolyMe 开屏桌面预览](reference/previews/desktop.png)
-
 ## 本地运行
 
 页面使用原生 HTML、CSS、SVG 和 JavaScript。预览服务使用 Node.js 18 或更新版本，无需安装项目依赖。在项目根目录运行：
