@@ -1,0 +1,653 @@
+{
+  "passed": true,
+  "intro": {
+    "ready": false,
+    "entries": [
+      {
+        "text": "",
+        "opacity": 0,
+        "visible": "hidden",
+        "loaded": true,
+        "rect": {
+          "x": 373.3828125,
+          "y": 490.265625,
+          "width": 94.359375,
+          "height": 85.15625
+        }
+      },
+      {
+        "text": "",
+        "opacity": 0,
+        "visible": "hidden",
+        "loaded": true,
+        "rect": {
+          "x": 481.2265625,
+          "y": 490.265625,
+          "width": 94.359375,
+          "height": 85.15625
+        }
+      },
+      {
+        "text": "",
+        "opacity": 0,
+        "visible": "hidden",
+        "loaded": true,
+        "rect": {
+          "x": 772.3984375,
+          "y": 490.265625,
+          "width": 94.359375,
+          "height": 85.15625
+        }
+      },
+      {
+        "text": "",
+        "opacity": 0,
+        "visible": "hidden",
+        "loaded": true,
+        "rect": {
+          "x": 880.2421875,
+          "y": 490.265625,
+          "width": 94.359375,
+          "height": 85.15625
+        }
+      }
+    ],
+    "moonParent": "cosmos",
+    "layers": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "fine": true,
+    "toggleHidden": true,
+    "togglePressed": "true",
+    "status": "",
+    "overflow": false
+  },
+  "stagger": {
+    "ready": false,
+    "entries": [
+      {
+        "text": "个人",
+        "opacity": 0.418601,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 373.3828125,
+          "y": 488.172607421875,
+          "width": 94.359375,
+          "height": 85.15625
+        }
+      },
+      {
+        "text": "项目",
+        "opacity": 0.0265345,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 481.2265625,
+          "y": 490.1329650878906,
+          "width": 94.359375,
+          "height": 85.15621948242188
+        }
+      },
+      {
+        "text": "",
+        "opacity": 0,
+        "visible": "hidden",
+        "loaded": true,
+        "rect": {
+          "x": 772.3984375,
+          "y": 490.265625,
+          "width": 94.359375,
+          "height": 85.15625
+        }
+      },
+      {
+        "text": "",
+        "opacity": 0,
+        "visible": "hidden",
+        "loaded": true,
+        "rect": {
+          "x": 880.2421875,
+          "y": 490.265625,
+          "width": 94.359375,
+          "height": 85.15625
+        }
+      }
+    ],
+    "moonParent": "cosmos",
+    "layers": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "fine": true,
+    "toggleHidden": true,
+    "togglePressed": "true",
+    "status": "",
+    "overflow": false
+  },
+  "desktop": {
+    "ready": true,
+    "entries": [
+      {
+        "text": "个人",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 373.3828125,
+          "y": 485.265625,
+          "width": 94.359375,
+          "height": 85.15625
+        }
+      },
+      {
+        "text": "项目",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 481.2265625,
+          "y": 485.265625,
+          "width": 94.359375,
+          "height": 85.15625
+        }
+      },
+      {
+        "text": "GitHub",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 772.3984375,
+          "y": 485.265625,
+          "width": 94.359375,
+          "height": 85.15625
+        }
+      },
+      {
+        "text": "博客",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 880.2421875,
+          "y": 485.265625,
+          "width": 94.359375,
+          "height": 85.15625
+        }
+      }
+    ],
+    "moonParent": "cosmos",
+    "layers": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "fine": true,
+    "toggleHidden": false,
+    "togglePressed": "true",
+    "status": "",
+    "overflow": false
+  },
+  "tilted": {
+    "ready": true,
+    "entries": [
+      {
+        "text": "个人",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 374.0821533203125,
+          "y": 482.3867492675781,
+          "width": 96.36520385742188,
+          "height": 85.91616821289062
+        }
+      },
+      {
+        "text": "项目",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 483.6895446777344,
+          "y": 482.6570129394531,
+          "width": 95.46829223632812,
+          "height": 85.61502075195312
+        }
+      },
+      {
+        "text": "GitHub",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 775.6065063476562,
+          "y": 483.3773498535156,
+          "width": 93.702392578125,
+          "height": 84.81240844726562
+        }
+      },
+      {
+        "text": "博客",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 882.1989135742188,
+          "y": 483.6407470703125,
+          "width": 93.27288818359375,
+          "height": 84.5189208984375
+        }
+      }
+    ],
+    "moonParent": "cosmos",
+    "layers": [
+      "translate(2.224 -1.331)",
+      "translate(1.335 -0.798)",
+      "translate(2.966 -1.774)",
+      "translate(2.966 -1.774)",
+      "translate(2.373 -1.419)",
+      "translate(6.303 -3.770)",
+      "translate(4.820 -2.883)",
+      "translate(4.078 -2.439)",
+      "translate(0.741 -0.444)",
+      "translate(6.303 -3.770)",
+      "translate(4.820 -2.883)"
+    ],
+    "fine": true,
+    "toggleHidden": false,
+    "togglePressed": "true",
+    "status": "",
+    "overflow": false
+  },
+  "paused": {
+    "ready": true,
+    "entries": [
+      {
+        "text": "个人",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 373.3828125,
+          "y": 485.265625,
+          "width": 94.359375,
+          "height": 85.15625
+        }
+      },
+      {
+        "text": "项目",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 481.2265625,
+          "y": 485.265625,
+          "width": 94.359375,
+          "height": 85.15625
+        }
+      },
+      {
+        "text": "GitHub",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 772.3984375,
+          "y": 485.265625,
+          "width": 94.359375,
+          "height": 85.15625
+        }
+      },
+      {
+        "text": "博客",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 880.2421875,
+          "y": 485.265625,
+          "width": 94.359375,
+          "height": 85.15625
+        }
+      }
+    ],
+    "moonParent": "cosmos",
+    "layers": [
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)"
+    ],
+    "fine": true,
+    "toggleHidden": false,
+    "togglePressed": "false",
+    "status": "",
+    "overflow": false
+  },
+  "mobile": {
+    "ready": true,
+    "entries": [
+      {
+        "text": "个人",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 12,
+          "y": 489.0546875,
+          "width": 87.75,
+          "height": 83.578125
+        }
+      },
+      {
+        "text": "项目",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 104.75,
+          "y": 489.0546875,
+          "width": 87.75,
+          "height": 83.578125
+        }
+      },
+      {
+        "text": "GitHub",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 197.5,
+          "y": 489.0546875,
+          "width": 87.75,
+          "height": 83.578125
+        }
+      },
+      {
+        "text": "博客",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 290.25,
+          "y": 489.0546875,
+          "width": 87.75,
+          "height": 83.578125
+        }
+      }
+    ],
+    "moonParent": "cosmos",
+    "layers": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "fine": false,
+    "toggleHidden": false,
+    "togglePressed": "false",
+    "status": "",
+    "overflow": false
+  },
+  "sensor": {
+    "ready": true,
+    "entries": [
+      {
+        "text": "个人",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 13.764491081237793,
+          "y": 489.971435546875,
+          "width": 88.43380737304688,
+          "height": 83.94244384765625
+        }
+      },
+      {
+        "text": "项目",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 107.12654876708984,
+          "y": 490.0602722167969,
+          "width": 87.9680404663086,
+          "height": 83.76589965820312
+        }
+      },
+      {
+        "text": "GitHub",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 200.09129333496094,
+          "y": 490.14874267578125,
+          "width": 87.60450744628906,
+          "height": 83.590087890625
+        }
+      },
+      {
+        "text": "博客",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 292.5776062011719,
+          "y": 490.2368469238281,
+          "width": 87.33209228515625,
+          "height": 83.41500854492188
+        }
+      }
+    ],
+    "moonParent": "cosmos",
+    "layers": [
+      "translate(1.556 0.673)",
+      "translate(0.934 0.404)",
+      "translate(2.075 0.898)",
+      "translate(2.075 0.898)",
+      "translate(1.660 0.718)",
+      "translate(4.409 1.908)",
+      "translate(3.372 1.459)",
+      "translate(2.853 1.235)",
+      "translate(0.519 0.224)",
+      "translate(4.409 1.908)",
+      "translate(3.372 1.459)"
+    ],
+    "fine": false,
+    "toggleHidden": false,
+    "togglePressed": "true",
+    "status": "",
+    "overflow": false
+  },
+  "denied": {
+    "ready": true,
+    "entries": [
+      {
+        "text": "个人",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 12.670123100280762,
+          "y": 489.39703369140625,
+          "width": 88.01895904541016,
+          "height": 83.7197265625
+        }
+      },
+      {
+        "text": "项目",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 105.66120147705078,
+          "y": 489.4366455078125,
+          "width": 87.8400650024414,
+          "height": 83.65185546875
+        }
+      },
+      {
+        "text": "GitHub",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 198.50035095214844,
+          "y": 489.47613525390625,
+          "width": 87.69871520996094,
+          "height": 83.58416748046875
+        }
+      },
+      {
+        "text": "博客",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 291.1543273925781,
+          "y": 489.515625,
+          "width": 87.59329223632812,
+          "height": 83.5166015625
+        }
+      }
+    ],
+    "moonParent": "cosmos",
+    "layers": [
+      "translate(0.600 0.260)",
+      "translate(0.360 0.156)",
+      "translate(0.801 0.346)",
+      "translate(0.801 0.346)",
+      "translate(0.640 0.277)",
+      "translate(1.701 0.736)",
+      "translate(1.301 0.563)",
+      "translate(1.101 0.476)",
+      "translate(0.200 0.087)",
+      "translate(1.701 0.736)",
+      "translate(1.301 0.563)"
+    ],
+    "fine": false,
+    "toggleHidden": false,
+    "togglePressed": "false",
+    "status": "未开启倾斜权限，画面保持静止",
+    "overflow": false
+  },
+  "reduced": {
+    "ready": true,
+    "entries": [
+      {
+        "text": "个人",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 12,
+          "y": 489.0546875,
+          "width": 87.75,
+          "height": 83.578125
+        }
+      },
+      {
+        "text": "项目",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 104.75,
+          "y": 489.0546875,
+          "width": 87.75,
+          "height": 83.578125
+        }
+      },
+      {
+        "text": "GitHub",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 197.5,
+          "y": 489.0546875,
+          "width": 87.75,
+          "height": 83.578125
+        }
+      },
+      {
+        "text": "博客",
+        "opacity": 1,
+        "visible": "visible",
+        "loaded": true,
+        "rect": {
+          "x": 290.25,
+          "y": 489.0546875,
+          "width": 87.75,
+          "height": 83.578125
+        }
+      }
+    ],
+    "moonParent": "cosmos",
+    "layers": [
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)",
+      "translate(0.000 0.000)"
+    ],
+    "fine": false,
+    "toggleHidden": true,
+    "togglePressed": "false",
+    "status": "未开启倾斜权限，画面保持静止",
+    "overflow": false
+  },
+  "badResponses": [],
+  "errors": []
+}
