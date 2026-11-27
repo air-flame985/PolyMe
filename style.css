@@ -71,3 +71,33 @@ a.entry{cursor:pointer;text-decoration:none}
  .entry:hover img,.entry:focus-visible img{transform:scale(var(--icon-scale,1))}
  .nav-motion{transform:none}
 }
+
+@media(prefers-reduced-motion:no-preference){
+ @view-transition{navigation:auto}
+}
+
+.blog-passage[hidden]{display:none}
+.blog-passage{position:fixed;inset:0;z-index:3;pointer-events:none;overflow:hidden}
+.blog-passage::before{content:"";position:absolute;inset:0;background:#060810;animation:passage-shade var(--passage-flight) ease-out both}
+.blog-passage-emblem{position:absolute;left:var(--passage-x);top:var(--passage-y);width:var(--passage-size);aspect-ratio:1;transform-origin:top left}
+.blog-passage-source,.blog-passage-book{position:absolute;inset:0;width:100%;height:100%}
+.blog-passage-source{animation:passage-fade-out 170ms ease var(--passage-split) both}
+.blog-passage-book{animation:passage-fade-in 170ms ease var(--passage-split) both}
+.blog-passage-wheel{position:absolute;left:12.5%;top:16.6015625%;width:65.234375%;aspect-ratio:1;animation:passage-fade-in 170ms ease var(--passage-split) both}
+.blog-passage-wheel svg{display:block;width:100%;height:100%;overflow:visible}
+.blog-passage-rim{opacity:.65}
+.blog-passage-volume{animation:passage-book-center var(--passage-close) ease var(--passage-flight) both}
+.blog-passage-leaf,.blog-passage-cover{transform-box:view-box;transform-origin:232px 0}
+.blog-passage-leaf{animation:passage-leaf-fold calc(var(--passage-close)*.58) cubic-bezier(.55,0,.72,.6) var(--passage-flight) both}
+.blog-passage-cover{animation:passage-cover-shut calc(var(--passage-close)*.56) cubic-bezier(.2,.65,.22,1) calc(var(--passage-flight) + var(--passage-close)*.44) both}
+[data-blog-passage-link]{-webkit-tap-highlight-color:transparent}
+.is-entering-blog [data-blog-passage-link] img{visibility:hidden}
+.blog-passage.is-spinning .blog-passage-wheel{animation:passage-wheel-out var(--passage-turn) cubic-bezier(.33,.15,.25,1) both}
+.blog-passage.is-spinning .blog-passage-book{animation:passage-fade-out 420ms ease both}
+@keyframes passage-shade{from{opacity:0}to{opacity:.82}}
+@keyframes passage-fade-in{from{opacity:0}to{opacity:1}}
+@keyframes passage-fade-out{from{opacity:1}to{opacity:0}}
+@keyframes passage-leaf-fold{0%{transform:scaleX(1);opacity:1}84%{opacity:1}100%{transform:scaleX(.025);opacity:0}}
+@keyframes passage-cover-shut{from{transform:scaleX(.025);opacity:0}22%{opacity:1}to{transform:scaleX(1);opacity:1}}
+@keyframes passage-book-center{to{transform:translateX(42px)}}
+@keyframes passage-wheel-out{to{transform:translateY(34vh) scale(5) rotate(180deg);opacity:0}}

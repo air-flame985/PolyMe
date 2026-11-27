@@ -58,6 +58,14 @@
  function activate(){if(ready)return;ready=true;scene.classList.add('is-ready');updateControl();}
  entries.at(-1).addEventListener('animationend',event=>{if(event.animationName==='entry-arrive')activate();});
  if(reduced.matches)activate();
+ window.addEventListener('pageshow',event=>{
+  if(!event.persisted||reduced.matches)return;
+  ready=false;scene.classList.remove('is-ready');updateControl();
+  for(const animation of scene.getAnimations({subtree:true})){
+   if(!(animation instanceof CSSAnimation))continue;
+   animation.cancel();animation.play();
+  }
+ });
  scene.addEventListener('pointermove',event=>{
   if(!ready||!enabled||sensorActive||reduced.matches||!fine.matches||event.pointerType==='touch')return;
   const box=scene.getBoundingClientRect();

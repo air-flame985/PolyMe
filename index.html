@@ -63,11 +63,55 @@
   <div class="entry-shell" style="--entry-x:31.2%;--entry-order:0"><button class="entry" type="button" aria-disabled="true" title="个人 · 暂未开放"><img src="./assets/nav-emblems-svg/personal.svg" alt="" width="72" height="72" draggable="false"><span>个人</span></button></div>
   <div class="entry-shell" style="--entry-x:39.2%;--entry-order:1"><button class="entry" type="button" aria-disabled="true" title="项目 · 暂未开放"><img src="./assets/nav-emblems-svg/projects.svg" alt="" width="72" height="72" draggable="false"><span>项目</span></button></div>
   <div class="entry-shell" style="--entry-x:60.8%;--entry-order:2"><button class="entry" type="button" aria-disabled="true" title="GitHub · 暂未开放"><img src="./assets/nav-emblems-svg/github.svg" alt="" width="72" height="72" draggable="false"><span>GitHub</span></button></div>
-  <div class="entry-shell" style="--entry-x:68.8%;--entry-order:3"><a class="entry" href="https://air-flame985.github.io/blog/"><img src="./assets/nav-emblems-svg/blog.svg" alt="" width="72" height="72" draggable="false"><span>博客</span></a></div>
+  <div class="entry-shell" style="--entry-x:68.8%;--entry-order:3"><a class="entry" href="https://air-flame985.github.io/blog/" data-blog-passage-link><img src="./assets/nav-emblems-svg/blog.svg" alt="" width="72" height="72" draggable="false"><span>博客</span></a></div>
  </div>
- <span id="entry-status" class="sr-only">四个入口暂未开放。</span>
+ <span id="entry-status" class="sr-only">个人、项目和 GitHub 入口暂未开放。</span>
 </nav>
 </div>
 <button class="motion-toggle" type="button" hidden aria-pressed="false" aria-label="开启倾斜效果" title="开启倾斜效果"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="4"/><ellipse cx="12" cy="12" rx="4" ry="9" transform="rotate(32 12 12)"/><circle cx="12" cy="12" r="1.5"/></svg></button>
 <span class="motion-status" role="status" aria-live="polite"></span>
-</main><script src="./scene.js"></script><script src="./navigation-motion.js"></script></body></html>
+</main>
+<div class="blog-passage" hidden aria-hidden="true">
+ <div class="blog-passage-emblem">
+  <img class="blog-passage-source" src="./assets/nav-emblems-svg/blog.svg" alt="" width="512" height="512">
+  <div class="blog-passage-wheel">
+   <svg viewBox="-167 -167 334 334" focusable="false">
+    <defs>
+     <clipPath id="passage-ornament">
+      <path clip-rule="evenodd" d="M0 0H512V512H0Z M121 314L126 226L145 197L154 171L233 184L310 174L329 199L341 315L242 321Z"/>
+     </clipPath>
+    </defs>
+    <g transform="translate(-231 -252)" clip-path="url(#passage-ornament)">
+     <image href="./assets/nav-emblems-svg/blog.svg" width="512" height="512"/>
+    </g>
+    <g class="blog-passage-rim" fill="none" stroke="#d6bc90">
+     <circle r="165" stroke-width="1.5"/>
+     <circle r="159" stroke-width="2.8" stroke-dasharray="1 8.3" stroke-linecap="round"/>
+     <path d="M0-166v13m166 153h-13M0 166v-13M-166 0h13M117-117l-7 7m7 227-7-7m-227 7 7-7m-7-227 7 7" stroke-width="2.4"/>
+    </g>
+   </svg>
+  </div>
+  <svg class="blog-passage-book" viewBox="0 0 512 512" focusable="false">
+   <defs>
+    <linearGradient id="passage-paper" x2=".85" y2="1">
+     <stop stop-color="#524737"/><stop offset="1" stop-color="#1b1a1e"/>
+    </linearGradient>
+   </defs>
+   <g class="blog-passage-volume" stroke="#d7c4a2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="url(#passage-paper)" d="M232 197C211 184 182 188 155 175L141 279C173 278 204 286 232 302Z"/>
+    <path fill="none" opacity=".56" d="M141 279L133 297Q196 291 232 302M137 289Q194 285 225 296M164 202Q197 205 219 217M162 213Q193 216 218 228M160 224Q189 228 217 239"/>
+    <g class="blog-passage-leaf">
+     <path fill="url(#passage-paper)" d="M232 197C251 182 284 187 308 177L316 278C285 277 253 283 232 302Z"/>
+     <path fill="none" opacity=".56" d="M316 278L326 296Q270 291 232 302M321 287Q272 284 239 296M246 216Q269 204 301 203M246 227Q272 216 302 214M246 238Q273 227 303 225"/>
+    </g>
+    <g class="blog-passage-cover">
+     <path fill="#201e23" d="M232 195L156 181L149 287L225 307L232 302Z"/>
+     <path fill="url(#passage-paper)" d="M232 191L155 175L147 281L225 301L232 296Z"/>
+     <path fill="none" opacity=".65" d="M222 199L163 187L157 273L219 289ZM191 219L201 235L190 251L180 235Z"/>
+     <path d="M191 227v16m-7-8h14" fill="none"/>
+    </g>
+   </g>
+  </svg>
+ </div>
+</div>
+<script src="./scene.js"></script><script src="./navigation-motion.js"></script><script src="./blog-passage.js"></script></body></html>
