@@ -41,6 +41,7 @@
 .nav-motion{transform:perspective(900px) translate3d(var(--nav-x,0px),var(--nav-y,0px),0) rotateX(var(--nav-rx,0deg)) rotateY(var(--nav-ry,0deg));transform-origin:50% 75%}
 .entry-shell{position:absolute;left:var(--entry-x);top:67.4%;width:7%;transform:translateX(-50%)}
 .entry{appearance:none;border:0;background:none;color:#cfc6b4;padding:0;margin:0;display:flex;flex-direction:column;align-items:center;gap:.05cqw;width:100%;min-width:44px;min-height:44px;font:400 clamp(10px,.94cqw,16px)/1.35 Georgia,"Songti SC","SimSun",serif;letter-spacing:.08em;cursor:default;pointer-events:auto;animation:entry-arrive .85s calc(4.6s + var(--entry-order)*.18s) both}
+a.entry{cursor:pointer;text-decoration:none}
 .entry img{display:block;width:5cqw;height:5cqw;min-width:40px;min-height:40px;filter:brightness(1.55) drop-shadow(0 0 1.5px #f9e2ba66) drop-shadow(0 0 5px #e2c59640);opacity:.98;transform:scale(var(--icon-scale,1));transition:filter .35s ease,transform .35s ease,opacity .35s ease}
 .entry img[src$="/blog.svg"]{--icon-scale:1.16}
 .entry span{white-space:nowrap;transition:color .3s ease;text-shadow:0 0 8px #e8d2a618}
